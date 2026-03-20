@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taping.ai — Premium AI Domain For Sale</title>
+  <meta name="description" content="Taping.ai is a premium .ai domain available for purchase. Perfect for AI-powered taping, recording, transcription, and media technology startups.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --gradient-1: #6366f1;
+      --gradient-2: #8b5cf6;
+      --gradient-3: #a855f7;
+      --accent: #818cf8;
+      --bg-dark: #0a0a0f;
+      --bg-card: rgba(255,255,255,0.03);
+      --border: rgba(255,255,255,0.06);
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-dark);
+      color: var(--text);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Animated background */
+    .bg-effects {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .bg-effects .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: 0.15;
+      animation: float 20s ease-in-out infinite;
+    }
+
+    .bg-effects .orb:nth-child(1) {
+      width: 600px; height: 600px;
+      background: var(--gradient-1);
+      top: -10%; left: -10%;
+      animation-delay: 0s;
+    }
+
+    .bg-effects .orb:nth-child(2) {
+      width: 500px; height: 500px;
+      background: var(--gradient-3);
+      bottom: -10%; right: -10%;
+      animation-delay: -7s;
+    }
+
+    .bg-effects .orb:nth-child(3) {
+      width: 400px; height: 400px;
+      background: var(--gradient-2);
+      top: 40%; left: 50%;
+      animation-delay: -14s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      25% { transform: translate(50px, -30px) scale(1.05); }
+      50% { transform: translate(-30px, 50px) scale(0.95); }
+      75% { transform: translate(40px, 20px) scale(1.02); }
+    }
+
+    /* Grid pattern overlay */
+    .grid-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .content { position: relative; z-index: 2; }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 2.5rem;
+      backdrop-filter: blur(10px);
+      animation: fadeInUp 0.8s ease;
+    }
+
+    .badge .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(52,211,153,0.4); }
+      50% { opacity: 0.8; box-shadow: 0 0 0 8px rgba(52,211,153,0); }
+    }
+
+    .domain-name {
+      font-size: clamp(3.5rem, 10vw, 8rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 0.8s ease 0.1s both;
+    }
+
+    .domain-name .highlight {
+      background: linear-gradient(135deg, var(--gradient-1), var(--gradient-2), var(--gradient-3));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .domain-name .tld {
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      color: var(--text-muted);
+      max-width: 600px;
+      line-height: 1.6;
+      margin-bottom: 3rem;
+      font-weight: 300;
+      animation: fadeInUp 0.8s ease 0.2s both;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      animation: fadeInUp 0.8s ease 0.3s both;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 14px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gradient-1), var(--gradient-3));
+      color: #fff;
+      box-shadow: 0 4px 30px rgba(99,102,241,0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 40px rgba(99,102,241,0.45);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(255,255,255,0.12);
+      transform: translateY(-2px);
+    }
+
+    .btn svg { width: 20px; height: 20px; }
+
+    /* Stats bar */
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 3rem;
+      margin-top: 5rem;
+      animation: fadeInUp 0.8s ease 0.5s both;
+    }
+
+    .stat { text-align: center; }
+    .stat-value {
+      font-size: 2rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--gradient-1), var(--gradient-3));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      font-weight: 400;
+    }
+
+    /* Sections */
+    section {
+      padding: 6rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+      line-height: 1.6;
+    }
+
+    /* Use cases grid */
+    .use-cases {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .use-case {
+      padding: 2rem;
+      border-radius: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      transition: all 0.3s ease;
+    }
+
+    .use-case:hover {
+      background: rgba(255,255,255,0.05);
+      border-color: rgba(255,255,255,0.1);
+      transform: translateY(-4px);
+    }
+
+    .use-case-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gradient-1), var(--gradient-3));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .use-case h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    .use-case p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Why section */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .why-item {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-radius: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+
+    .why-item:hover {
+      background: rgba(255,255,255,0.05);
+      transform: translateY(-4px);
+    }
+
+    .why-item .icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .why-item h3 {
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .why-item p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      text-align: center;
+      padding: 8rem 2rem;
+    }
+
+    .cta-box {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 4rem 3rem;
+      border-radius: 28px;
+      background: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(168,85,247,0.1));
+      border: 1px solid rgba(99,102,241,0.2);
+      backdrop-filter: blur(20px);
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .cta-box p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .price-hint {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 100px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 1.5rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .stats { gap: 2rem; }
+      .cta-box { padding: 3rem 1.5rem; }
+      .btn { padding: 14px 28px; font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-effects">
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <div class="orb"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <div class="content">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge">
+        <span class="dot"></span>
+        Premium Domain Available
+      </div>
+
+      <h1 class="domain-name">
+        <span class="highlight">Taping</span><span class="tld">.ai</span>
+      </h1>
+
+      <p class="tagline">
+        A rare, brandable <strong>.ai domain</strong> ready to power the next generation of intelligent recording, transcription, and media technology.
+      </p>
+
+      <div class="cta-group">
+        <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" class="btn btn-primary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Buy This Domain
+        </a>
+        <a href="#why" class="btn btn-secondary">
+          Learn More
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-value">7</div>
+          <div class="stat-label">Characters</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">.AI</div>
+          <div class="stat-label">Premium TLD</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">$1T+</div>
+          <div class="stat-label">AI Market by 2030</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">1-Word</div>
+          <div class="stat-label">Exact Match</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section id="use-cases" class="fade-in">
+      <h2 class="section-title">Built for Billion-Dollar Ideas</h2>
+      <p class="section-subtitle">
+        Taping.ai is the perfect brand for any AI venture in recording, media, or documentation.
+      </p>
+
+      <div class="use-cases">
+        <div class="use-case">
+          <div class="use-case-icon">&#127908;</div>
+          <h3>AI Transcription</h3>
+          <p>Launch an intelligent transcription platform that converts audio and video into accurate, searchable text in real time.</p>
+        </div>
+        <div class="use-case">
+          <div class="use-case-icon">&#127909;</div>
+          <h3>Smart Recording</h3>
+          <p>Build an AI-powered recording tool for meetings, lectures, and interviews — with auto-highlights and summaries.</p>
+        </div>
+        <div class="use-case">
+          <div class="use-case-icon">&#128218;</div>
+          <h3>Content Documentation</h3>
+          <p>Create an automated documentation platform that captures, organizes, and indexes multimedia content with AI.</p>
+        </div>
+        <div class="use-case">
+          <div class="use-case-icon">&#127911;</div>
+          <h3>Podcast &amp; Media AI</h3>
+          <p>Power a next-gen podcast platform with AI editing, chapter detection, and automatic show notes generation.</p>
+        </div>
+        <div class="use-case">
+          <div class="use-case-icon">&#128274;</div>
+          <h3>Compliance Recording</h3>
+          <p>Build a regulated-industry recording solution with AI-powered monitoring, flagging, and compliance analysis.</p>
+        </div>
+        <div class="use-case">
+          <div class="use-case-icon">&#9889;</div>
+          <h3>Real-Time Captioning</h3>
+          <p>Launch a live captioning and accessibility service powered by cutting-edge speech recognition AI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why This Domain -->
+    <section id="why" class="fade-in">
+      <h2 class="section-title">Why Taping.ai?</h2>
+      <p class="section-subtitle">
+        Premium domains are digital real estate. Here's why this one is exceptional.
+      </p>
+
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="icon">&#128161;</div>
+          <h3>Instantly Memorable</h3>
+          <p>One real English word + .ai. Your customers will never forget your URL.</p>
+        </div>
+        <div class="why-item">
+          <div class="icon">&#128270;</div>
+          <h3>SEO Powerhouse</h3>
+          <p>Exact-match keyword domain for "taping" in the most in-demand TLD of the decade.</p>
+        </div>
+        <div class="why-item">
+          <div class="icon">&#128640;</div>
+          <h3>Startup Ready</h3>
+          <p>Skip months of brand development. Launch with a name that already communicates your product.</p>
+        </div>
+        <div class="why-item">
+          <div class="icon">&#128200;</div>
+          <h3>Appreciating Asset</h3>
+          <p>.AI domains are appreciating rapidly. Premium one-word .ai domains have sold for six and seven figures.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section fade-in">
+      <div class="cta-box">
+        <h2>Make Taping.ai Yours</h2>
+        <p>
+          Premium one-word .ai domains are almost gone. Don't let a competitor claim this brand before you do.
+        </p>
+        <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" class="btn btn-primary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Buy on Sedo
+        </a>
+        <div class="price-hint">Secure purchase through Sedo — trusted by 2M+ domain buyers</div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Taping.ai &mdash; This domain is listed for sale.
+      <br>Secure transaction via <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Sedo</a>.
+    </footer>
+
+  </div>
+
+  <script>
+    // Intersection Observer for fade-in animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
